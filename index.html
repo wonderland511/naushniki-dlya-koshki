@@ -37,7 +37,7 @@ header.hero{padding:56px 0 18px;position:relative}
   background:radial-gradient(closest-side,rgba(124,92,255,.28),transparent);pointer-events:none}
 .glow::after{content:"";position:absolute;left:-120px;top:120px;width:420px;height:420px;border-radius:50%;
   background:radial-gradient(closest-side,rgba(255,126,182,.16),transparent);pointer-events:none}
-.herogrid>*,.grid2>*,.how>*,.tips>*,.choice>*{min-width:0}
+.herogrid>*,.grid2>*,.how>*,.tips>*{min-width:0}
 .herogrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:36px;align-items:center;position:relative;z-index:1}
 .eyebrow{color:var(--accent);font-weight:600;font-size:15px;letter-spacing:.02em;margin:0 0 10px}
 h1{font-size:clamp(34px,6vw,58px);line-height:1.03;letter-spacing:-.025em;margin:0 0 16px;font-weight:700}
@@ -57,19 +57,6 @@ section{padding:30px 0}
 main{padding-bottom:64px}
 .sub-h{margin:0 0 22px;max-width:760px;color:var(--muted)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
-
-/* Заказ в другой город */
-.choice{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.opt{padding:24px;display:flex;flex-direction:column;gap:12px}
-.opt.best{background:linear-gradient(135deg,rgba(124,92,255,.16),rgba(255,126,182,.10)),var(--card)}
-.opt .q{font-size:14px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--accent)}
-.opt h3{font-size:24px}
-.opt p{margin:0;color:var(--muted);font-size:15.5px}
-.opt p strong{color:var(--text)}
-.msg{padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
-.msg .btn{width:100%}
-.msg .lbl{color:var(--muted);font-size:14px}
-.msg p{margin:10px 0 0;font-size:19px;line-height:1.5}
 
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;
   border-radius:999px;padding:5px 11px;background:var(--chip);color:var(--text);border:1px solid var(--line)}
@@ -162,7 +149,6 @@ main{padding-bottom:64px}
   .herogrid{grid-template-columns:minmax(0,1fr)}
   .herofig{max-width:380px}
   .grid2,.how,.tips{grid-template-columns:minmax(0,1fr)}
-  .choice{grid-template-columns:minmax(0,1fr)}
   header.hero{padding-top:40px}
   .sticker{width:96px;height:96px}
 }
@@ -181,10 +167,10 @@ main{padding-bottom:64px}
     <div>
       <p class="eyebrow reveal">Подборка · проверено 4 декабря 2026</p>
       <h1 class="reveal d1">Наушники для кошечки <span class="grad">от салютов</span></h1>
-      <p class="lead reveal d2">Специальные наушники для кошек мягкие и эластичные: они плотно закрывают уши, приглушают грохот и слегка обнимают голову. Ниже: что заказать в другой город, какой нужен размер и как приучить кошечку до Нового года.</p>
+      <p class="lead reveal d2">Специальные наушники для кошек мягкие и эластичные: они плотно закрывают уши, приглушают грохот и слегка обнимают голову. Ниже: какие выбрать и как приучить кошечку до Нового года.</p>
       <ul class="chips reveal d3">
-        <li>Голову измерят → <b>Yoriki, размер 1</b></li>
-        <li>Отправьте <b>до праздников</b></li>
+        <li>★ Лучший выбор: <b>Yoriki, размер 1</b></li>
+        <li>Цена от <b>$6,23</b></li>
       </ul>
     </div>
     <figure class="herofig reveal d2">
@@ -195,32 +181,6 @@ main{padding-bottom:64px}
 </header>
 
 <main>
-
-<section id="remote">
-  <div class="wrap">
-    <h2 class="reveal">Заказ в другой город</h2>
-    <p class="sub-h reveal">Кошечка сейчас не с вами, поэтому попросите того, кто рядом с ней, измерить ей голову: от обхвата зависит размер.</p>
-    <div class="choice">
-      <div class="card opt best reveal d1">
-        <span class="q">Если голову измерят</span>
-        <h3>Yoriki, размер 1</h3>
-        <div class="price"><span class="usd">$6,23</span><span class="rub">516 ₽ на WB · на Ozon 290–300 ₽ ≈ $3,50–3,62, <span class="unver">не проверено</span></span></div>
-        <p>Подходит при обхвате головы <strong>до 35 см</strong>, если больше — нужен размер 2 (до 40 см). Нижней границы в таблице нет, поэтому как наушники сядут на совсем маленькую голову, заранее не понять.</p>
-        <div class="btns">
-          <a class="btn" href="https://www.wildberries.ru/catalog/1124487091/detail.aspx" target="_blank" rel="noopener">Wildberries</a>
-          <a class="btn ghost" href="https://www.ozon.ru/product/4584375064/" target="_blank" rel="noopener">Ozon</a>
-        </div>
-      </div>
-      <div class="card msg reveal d2">
-        <div>
-          <span class="lbl">Сообщение, чтобы попросить измерить</span>
-          <p id="msgText">Можешь, пожалуйста, мягким сантиметром измерить кошечке обхват головы в самом широком месте — перед ушками, чуть выше глаз — и прислать цифру?</p>
-        </div>
-        <button class="btn ghost" type="button" id="copyMsg">Скопировать</button>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section id="picks">
   <div class="wrap">
@@ -243,7 +203,7 @@ main{padding-bottom:64px}
           <div class="dots"></div>
         </div>
         <div class="body">
-          <div class="rank"><span class="n">1</span><span class="badge best">★ Если голову измерят</span></div>
+          <div class="rank"><span class="n">1</span><span class="badge best">★ Лучший выбор</span></div>
           <h3>Yoriki, наушники антистресс</h3>
           <div class="price"><span class="usd">$6,23</span><span class="rub">516 ₽ на WB · $6,04 с WB Кошельком</span></div>
           <div class="sizebox">
@@ -274,6 +234,8 @@ main{padding-bottom:64px}
         <div class="carousel">
           <div class="track">
             <button type="button" aria-label="Увеличить фото 1"><img src="img/artero-1.jpg" alt="Artero Focus: набор махровых наушников трёх размеров — красные, бирюзовые, коричневые" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 2"><img src="img/artero-2.jpg" alt="Artero Focus на собаках: красные наушники на бордер-колли, коричневые на шнауцере" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 3"><img src="img/artero-3.jpg" alt="Artero Focus: шнауцер в коричневых махровых наушниках" loading="lazy" onerror="this.closest('button').remove()"></button>
           </div>
           <button class="cbtn prev" type="button" aria-label="Предыдущее фото">‹</button>
           <button class="cbtn next" type="button" aria-label="Следующее фото">›</button>
@@ -392,33 +354,10 @@ main{padding-bottom:64px}
   </div>
 </section>
 
-<section id="size">
-  <div class="wrap">
-    <h2 class="reveal">Как подобрать размер</h2>
-    <div class="how">
-      <div class="card reveal d1">
-        <span class="num">1</span>
-        <h3>Измерьте голову</h3>
-        <p>Мягкой сантиметровой лентой в самом широком месте. Yoriki советует мерить перед ушами и над глазами, Happy Hoodie — по самой широкой части головы вместе с ушами.</p>
-      </div>
-      <div class="card reveal d2">
-        <span class="num">2</span>
-        <h3>Сверьте с таблицей</h3>
-        <p>До 35 см — Yoriki, размер 1. У Happy Hoodie: 20–25 см — XS, 25–33 см — S.</p>
-      </div>
-      <div class="card reveal d3">
-        <span class="num">3</span>
-        <h3>Проверьте посадку</h3>
-        <p>Уши закрыты, а глаза, нос и рот свободны. Наушники прилегают плотно, но не давят. Если сползают на глаза, подверните край или сложите их.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="train">
   <div class="wrap">
     <h2 class="reveal">Как приучить за 4 недели</h2>
-    <p class="sub-h reveal">Наушники стоит заказать сейчас, чтобы они приехали до праздников. Если впервые надеть их в новогоднюю ночь, кошка не успеет к ним привыкнуть. Шаги ниже — по инструкциям производителей, их можно переслать тому, кто рядом с кошечкой.</p>
+    <p class="sub-h reveal">Начинайте заранее: если впервые надеть наушники в новогоднюю ночь, кошка не успеет к ним привыкнуть. Шаги ниже — по инструкциям производителей.</p>
     <div class="how">
       <div class="card reveal d1">
         <span class="num">1</span>
@@ -518,15 +457,6 @@ main{padding-bottom:64px}
     im.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); o(); } });
   });
 
-  var cb=document.getElementById('copyMsg');
-  if(cb){ cb.addEventListener('click',function(){
-    var t=document.getElementById('msgText').textContent.trim();
-    function done(){ cb.textContent='Скопировано ✓'; setTimeout(function(){ cb.textContent='Скопировать'; },2000); }
-    function fallback(){ var ta=document.createElement('textarea'); ta.value=t; ta.setAttribute('readonly','');
-      ta.style.position='fixed'; ta.style.left='-9999px'; document.body.appendChild(ta); ta.select();
-      try{ document.execCommand('copy'); done(); }catch(e){} document.body.removeChild(ta); }
-    if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(done,fallback); } else { fallback(); }
-  }); }
 })();
 </script>
 <script type="module">
@@ -535,7 +465,7 @@ main{padding-bottom:64px}
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const { animate } = await import("https://cdn.jsdelivr.net/npm/motion@11/+esm");
     // Только hover/tap-микроанимации; видимость контента от JS не зависит
-    document.querySelectorAll('.btn, .product, .opt, .how .card, .tips li').forEach(el => {
+    document.querySelectorAll('.btn, .product, .how .card, .tips li').forEach(el => {
       const big = el.classList.contains('btn') ? 1.03 : 1.01;
       el.addEventListener('pointerenter', () => animate(el, { scale: big }, { duration: .2 }));
       el.addEventListener('pointerleave', () => animate(el, { scale: 1 }, { duration: .2 }));
