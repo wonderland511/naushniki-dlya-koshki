@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<title>Наушники для кошечки от салютов</title>
+<style>
+:root{
+  --bg:#0b0b12; --bg2:#13131c; --card:#161620; --line:rgba(255,255,255,.09);
+  --text:#f5f5f7; --muted:#a3a3b2; --accent:#b69cff; --accent2:#7c5cff; --pink:#ff7eb6;
+  --good:#4ade80; --warn:#fbbf24; --bad:#f87171; --chip:#1f1f2b; --shadow:0 20px 50px rgba(0,0,0,.45);
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#f5f5f7; --bg2:#ffffff; --card:#ffffff; --line:rgba(0,0,0,.08);
+    --text:#1d1d1f; --muted:#6e6e73; --accent:#6d3fe0; --accent2:#5b2fd0; --pink:#d4317a;
+    --good:#15803d; --warn:#b45309; --bad:#b91c1c; --chip:#efedf6; --shadow:0 18px 40px rgba(40,20,90,.10); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+@keyframes fadeInUp{ from{opacity:0;transform:translateY(16px);} to{opacity:1;transform:translateY(0);} }
+.reveal{ animation:fadeInUp .55s ease-out both; }
+.reveal.d1{animation-delay:.08s}.reveal.d2{animation-delay:.16s}.reveal.d3{animation-delay:.24s}
+@media (prefers-reduced-motion: reduce){ .reveal{ animation:none; opacity:1; transform:none; } html{scroll-behavior:auto} }
+
+/* Шапка */
+header.hero{padding:56px 0 18px;position:relative}
+.glow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.glow::before{content:"";position:absolute;inset:-40% -10% auto auto;width:620px;height:620px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(124,92,255,.28),transparent);pointer-events:none}
+.glow::after{content:"";position:absolute;left:-120px;top:120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,126,182,.16),transparent);pointer-events:none}
+.herogrid>*,.grid2>*,.how>*,.tips>*{min-width:0}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:36px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--accent);font-weight:600;font-size:15px;letter-spacing:.02em;margin:0 0 10px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.03;letter-spacing:-.025em;margin:0 0 16px;font-weight:700}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;line-height:1.1;margin:0 0 12px}
+h3{font-size:21px;letter-spacing:-.01em;margin:0;line-height:1.25}
+.lead{color:var(--muted);font-size:19px;max-width:620px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.chips li{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:15px}
+.chips b{font-weight:700}
+.herofig{position:relative;margin:0}
+.herofig img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:28px;box-shadow:var(--shadow);display:block;cursor:zoom-in;background:#fff}
+.herofig figcaption{position:absolute;left:14px;bottom:14px;background:rgba(15,15,20,.72);color:#fff;font-size:14px;
+  border-radius:999px;padding:7px 13px;backdrop-filter:blur(8px)}
+
+section{padding:30px 0}
+.sub-h{margin:0 0 22px;max-width:760px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
+
+/* Честно */
+.honest{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.honest .card{padding:22px}
+.honest .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--chip);border:1px solid var(--line);margin-bottom:12px}
+.honest .ic svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.honest h3{font-size:19px;margin:0 0 8px}
+.honest p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* Вердикт */
+.verdict{padding:26px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;
+  background:linear-gradient(135deg,rgba(124,92,255,.16),rgba(255,126,182,.10)),var(--card)}
+.verdict p{margin:8px 0 0;color:var(--muted)}
+.verdict strong{color:var(--text)}
+.vbtns{display:flex;flex-direction:column;gap:10px}
+
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;
+  border-radius:999px;padding:5px 11px;background:var(--chip);color:var(--text);border:1px solid var(--line)}
+.badge.best{background:linear-gradient(90deg,var(--accent2),var(--pink));color:#fff;border-color:transparent}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:14px;
+  background:var(--accent2);color:#fff;font-weight:600;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:background .2s;text-align:center}
+.btn:hover{background:#6a48f0}
+.btn:focus-visible,.cbtn:focus-visible,.track button:focus-visible,.herofig img:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.btn.ghost:hover{background:rgba(182,156,255,.12)}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.btns.one{grid-template-columns:1fr}
+
+/* Карточки товаров */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.product{overflow:hidden;display:flex;flex-direction:column}
+.product .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:13px;flex:1}
+.rank{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rank .n{font-weight:700;color:var(--muted);font-size:15px}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price .usd{font-size:34px;font-weight:700;letter-spacing:-.02em}
+.price .rub{color:var(--muted);font-size:15px}
+.price .usd.small{font-size:22px}
+.sizebox{background:var(--chip);border:1px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.sizebox .lbl{color:var(--muted);font-size:14px;width:100%}
+.sizebox .sz{font-size:24px;font-weight:700;letter-spacing:-.01em}
+.sizebox .dims{width:100%;font-size:15px}
+.sizebox .sizenote{width:100%;color:var(--muted);font-size:14px}
+.why{margin:0;font-size:15.5px;color:var(--muted)}
+.why strong{color:var(--text)}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:15px}
+.facts li{display:flex;gap:10px}
+.facts .k{color:var(--muted);min-width:118px;flex:0 0 auto}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:15px}
+.pc ul{margin:6px 0 0;padding-left:18px}
+.pc li{margin:3px 0}
+.pc .plus b{color:var(--good)} .pc .minus b{color:var(--warn)}
+.unver{font-size:13.5px;color:var(--warn)}
+
+/* Карусель */
+.carousel{position:relative;background:#fff}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:1/1}
+.track::-webkit-scrollbar{display:none}
+.track button{flex:0 0 100%;scroll-snap-align:center;border:0;padding:0;margin:0;background:#fff;cursor:zoom-in}
+.track img{width:100%;height:100%;object-fit:contain;display:block}
+.cbtn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;
+  background:rgba(20,20,25,.62);color:#fff;font-size:24px;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.cbtn.prev{left:10px}.cbtn.next{right:10px}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots span{width:7px;height:7px;border-radius:50%;background:rgba(0,0,0,.22)}
+.dots span.on{background:rgba(0,0,0,.65)}
+.zoomhint{position:absolute;top:10px;right:10px;background:rgba(20,20,25,.62);color:#fff;font-size:12px;border-radius:999px;padding:4px 10px;pointer-events:none}
+
+/* Шаги */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.how .card{padding:22px}
+.how .num{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent2);color:#fff;font-size:15px;font-weight:700}
+.how h3{margin:10px 0 8px;font-size:19px}
+.how p{margin:0;color:var(--muted);font-size:15.5px}
+.how p + p{margin-top:8px}
+.how .src{font-size:13px}
+
+/* Таблица */
+.tablewrap{overflow-x:auto;border-radius:20px;border:1px solid var(--line);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:820px;font-size:15px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--bg2);font-weight:600;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+tbody tr:last-child td{border-bottom:0}
+td a{text-decoration:none}
+td a:hover{text-decoration:underline}
+td .sub{display:block;color:var(--muted);font-size:13px}
+.pill{font-weight:700;white-space:nowrap}
+
+/* Ночь салюта */
+.nighthead{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:6px}
+.nighthead h2{margin:0}
+.sticker{flex:0 0 auto;width:120px;height:120px;border-radius:50%;object-fit:cover;display:block;
+  border:4px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.35);transform:rotate(6deg)}
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;list-style:none;margin:0;padding:0}
+.tips li{padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.tips .dot{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--chip);border:1px solid var(--line)}
+.tips .dot svg{width:16px;height:16px;stroke:var(--accent);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tips b{display:block;margin-bottom:2px}
+.tips span{color:var(--muted);font-size:15.5px}
+.vet{margin-top:18px;padding:22px 24px;border-left:4px solid var(--pink)}
+.vet h3{margin:0 0 8px}
+.vet p{margin:0 0 8px;color:var(--muted)}
+.vet p:last-child{margin:0}
+
+.sources{padding:22px 24px}
+.sources ol{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px}
+.sources li{color:var(--muted)}
+footer{padding:26px 0 70px;color:var(--muted);font-size:14px}
+footer p{margin:0 0 8px}
+
+/* Лайтбокс */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:50}
+.lb.open{display:flex}
+.lb img{max-width:92vw;max-height:84vh;object-fit:contain;border-radius:10px;background:#fff}
+.lb .x,.lb .lp,.lb .ln{position:absolute;border:0;background:rgba(255,255,255,.16);color:#fff;width:56px;height:56px;border-radius:50%;font-size:28px;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .lp{left:18px;top:50%;transform:translateY(-50%)}.lb .ln{right:18px;top:50%;transform:translateY(-50%)}
+.lb .cnt{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#ddd;font-size:15px}
+
+@media (max-width:860px){
+  .herogrid{grid-template-columns:minmax(0,1fr)}
+  .herofig{max-width:380px}
+  .grid2,.how,.honest,.tips{grid-template-columns:minmax(0,1fr)}
+  .verdict{grid-template-columns:1fr}
+  header.hero{padding-top:40px}
+  .sticker{width:96px;height:96px}
+}
+@media (max-width:520px){
+  .pc,.btns{grid-template-columns:1fr}
+  .facts .k{min-width:100px}
+  .price .usd{font-size:30px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap herogrid">
+    <div>
+      <p class="eyebrow reveal">Подборка · проверено 4 декабря 2026</p>
+      <h1 class="reveal d1">Наушники для кошечки <span class="grad">от салютов</span></h1>
+      <p class="lead reveal d2">Для кошек делают не наушники, а мягкие повязки-снуды. Они плотно закрывают уши, приглушают грохот и слегка обнимают голову. Ниже: какую брать, какой размер нужен и как приучить кошку до Нового года.</p>
+      <ul class="chips reveal d3">
+        <li>★ Лучший выбор: <b>Yoriki, размер 1</b></li>
+        <li>Цена от <b>$6,23</b></li>
+        <li>До Нового года <b>4 недели</b>, начинайте приучать уже сейчас</li>
+      </ul>
+    </div>
+    <figure class="herofig reveal d2">
+      <img src="img/yoriki-1.jpg" alt="Рыжий кот в полосатой повязке-снуде Yoriki, уши закрыты" data-lb tabindex="0">
+      <figcaption>Повязка Yoriki на кошке</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+
+<section id="honest">
+  <div class="wrap">
+    <h2 class="reveal">Сначала честно</h2>
+    <p class="sub-h reveal">Повязка помогает, но волшебной кнопки «тишина» нет. Чтобы потом не разочароваться, вот три вещи, которые стоит знать заранее.</p>
+    <div class="honest">
+      <div class="card reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
+        <h3>Тише, но не беззвучно</h3>
+        <p>Создатели Happy Hoodie прямо пишут: повязка «уменьшает шум, но не убирает его полностью». По их словам, звук глушит не толщина ткани, а то, что ткань плотно прижимает уши и мягко сдавливает голову.</p>
+      </div>
+      <div class="card reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
+        <h3>Только если кошка согласна</h3>
+        <p>Некоторым кошкам повязка сама по себе неприятна. В отзыве на WB владелица мейн-куна пишет: «Коту не понравилось, сбежал». Поэтому приучать нужно заранее, а надевать силой нельзя.</p>
+      </div>
+      <div class="card reveal d3">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+        <h3>Помощник, а не лечение</h3>
+        <p>Независимых исследований таких повязок на кошках я не нашла. В одном отзыве на WB владелец собаки пишет, что от салюта повязка «не помогает совсем». Лучше всего она работает вместе с укрытием, закрытыми окнами и фоновым звуком <a href="#night">(см. ниже)</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="card verdict reveal">
+      <div>
+        <span class="badge best">★ Лучший выбор</span>
+        <h2 style="margin-top:12px">Yoriki, повязка-снуд, размер 1</h2>
+        <p>Из повязок на WB и Ozon только у этой размер прямо рассчитан на небольшую голову: <strong>обхват до 35 см</strong>. Продавец показывает её на рыжем коте. Её можно сложить вдвое, чтобы глушила сильнее. Стоит <strong>$6,23</strong> (516 ₽ на WB), так что можно взять две: одну на примерку, вторую про запас.</p>
+      </div>
+      <div class="vbtns">
+        <a class="btn" href="https://www.wildberries.ru/catalog/1124487091/detail.aspx" target="_blank" rel="noopener">Открыть на Wildberries →</a>
+        <a class="btn ghost" href="https://www.ozon.ru/product/4584375064/" target="_blank" rel="noopener">Открыть на Ozon →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="picks">
+  <div class="wrap">
+    <h2 class="reveal">4 повязки, которые стоит рассмотреть</h2>
+    <p class="sub-h reveal">Цены в долларах по курсу ЦБ РФ на 4 декабря 2026 года (1 $ = 82,8380 ₽). Цены Ozon взяты из вашей таблицы: Ozon не пускает автоматическую проверку, поэтому подтвердить их я не смогла.</p>
+    <div class="grid2">
+
+      <!-- 1. Yoriki -->
+      <article class="card product reveal d1">
+        <div class="carousel">
+          <div class="track">
+            <button type="button" aria-label="Увеличить фото 1"><img src="img/yoriki-1.jpg" alt="Yoriki: рыжий кот в зелёно-розовой полосатой повязке" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 2"><img src="img/yoriki-2.jpg" alt="Yoriki: защита от шума — фейерверки, поездки, сушка" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 3"><img src="img/yoriki-3.jpg" alt="Yoriki: таблица размеров — размер 1 до 35 см, размер 2 до 40 см" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 4"><img src="img/yoriki-4.jpg" alt="Yoriki: как приучать и не оставлять дольше 20 минут без присмотра" loading="lazy" onerror="this.closest('button').remove()"></button>
+          </div>
+          <button class="cbtn prev" type="button" aria-label="Предыдущее фото">‹</button>
+          <button class="cbtn next" type="button" aria-label="Следующее фото">›</button>
+          <span class="zoomhint">Нажмите, чтобы увеличить</span>
+          <div class="dots"></div>
+        </div>
+        <div class="body">
+          <div class="rank"><span class="n">1</span><span class="badge best">★ Лучший выбор</span></div>
+          <h3>Yoriki, повязка на уши антистресс</h3>
+          <div class="price"><span class="usd">$6,23</span><span class="rub">516 ₽ на WB · $6,04 с WB Кошельком</span></div>
+          <div class="sizebox">
+            <span class="lbl">Размер для кошки</span>
+            <span class="sz">1</span>
+            <span class="dims">обхват головы до 35 см · длина 13 см · ширина 9 см</span>
+          </div>
+          <p class="why">Единственная из повязок на WB и Ozon, у которой <strong>размер под небольшую голову</strong> указан в таблице, а на фото она надета на кошку. Продавец пишет, что её можно сложить вдвое, чтобы приглушала сильнее.</p>
+          <ul class="facts">
+            <li><span class="k">Материал</span><span>трикотаж; на картинке продавца написано «натуральный хлопок»</span></li>
+            <li><span class="k">Стирка</span><span>в машинке при 30 °C</span></li>
+            <li><span class="k">Оценки</span><span>WB: 5,0 (3 оценки). Ozon: 4,8 по 90 отзывам — <span class="unver">по вашей таблице, не проверено</span></span></li>
+            <li><span class="k">Ozon</span><span>290–300 ₽ ≈ $3,50–3,62 — <span class="unver">не проверено</span></span></li>
+          </ul>
+          <div class="pc">
+            <div class="plus"><b>Плюсы</b><ul><li>Размер подходит для кошки</li><li>Можно сложить вдвое</li><li>Дешёвая: можно взять две</li></ul></div>
+            <div class="minus"><b>Минусы</b><ul><li>Цвет приходит случайный</li><li>Продавец: не оставлять без присмотра дольше 20 минут</li><li>На WB пока мало оценок</li></ul></div>
+          </div>
+          <div class="btns">
+            <a class="btn" href="https://www.wildberries.ru/catalog/1124487091/detail.aspx" target="_blank" rel="noopener">Wildberries</a>
+            <a class="btn ghost" href="https://www.ozon.ru/product/4584375064/" target="_blank" rel="noopener">Ozon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Show Tech -->
+      <article class="card product reveal d2">
+        <div class="carousel">
+          <div class="track">
+            <button type="button" aria-label="Увеличить фото 1"><img src="img/showtech-1.jpg" alt="Show Tech Ear Buddy S, розовая звукоизоляционная повязка" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 2"><img src="img/showtech-2.jpg" alt="Show Tech S: размеры 10,5 × 11 см, диаметр 23 см" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 3"><img src="img/showtech-3.jpg" alt="Show Tech: отзывы покупателей о кошках" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 4"><img src="img/showtech-4.jpg" alt="Show Tech: четыре размера S, M, L, XL" loading="lazy" onerror="this.closest('button').remove()"></button>
+          </div>
+          <button class="cbtn prev" type="button" aria-label="Предыдущее фото">‹</button>
+          <button class="cbtn next" type="button" aria-label="Следующее фото">›</button>
+          <span class="zoomhint">Нажмите, чтобы увеличить</span>
+          <div class="dots"></div>
+        </div>
+        <div class="body">
+          <div class="rank"><span class="n">2</span><span class="badge">Больше всего оценок</span></div>
+          <h3>Show Tech Ear Buddy, розовая S</h3>
+          <div class="price"><span class="usd">от $8,52</span><span class="rub">от 706 ₽ у других продавцов на WB</span></div>
+          <div class="sizebox">
+            <span class="lbl">Размер для кошки</span>
+            <span class="sz">S</span>
+            <span class="dims">окружность самой повязки 23 см · 10,5 × 11 см</span>
+            <span class="sizenote">Продавец пишет: «удобен при окружности головы 40 см». Это самый маленький из четырёх размеров.</span>
+          </div>
+          <p class="why">Сделана в Бельгии, продавец пишет, что её «создали грумеры». На WB <strong>4,8 по 145 оценкам</strong>. На картинке продавца есть отзыв: «Котики более спокойны во время сушки феном».</p>
+          <ul class="facts">
+            <li><span class="k">Материал</span><span>мягкий эластичный трикотаж</span></li>
+            <li><span class="k">Стирка</span><span>в машинке, после каждого использования</span></li>
+            <li><span class="k">Наличие</span><span>у основного продавца S нет, у других продавцов на WB есть</span></li>
+            <li><span class="k">Ozon</span><span><span class="unver">цену и наличие проверить не удалось</span></span></li>
+          </ul>
+          <div class="pc">
+            <div class="plus"><b>Плюсы</b><ul><li>Много оценок</li><li>В отзывах о кошках: спокойнее переносят фен</li></ul></div>
+            <div class="minus"><b>Минусы</b><ul><li>Размеры путаные: у мейн-куна с обхватом 36 см даже M «стягивает морду, глаза закрываются»</li><li>Отзыв про собаку: от салюта «не помогает совсем»</li></ul></div>
+          </div>
+          <div class="btns">
+            <a class="btn" href="https://www.wildberries.ru/catalog/87750608/detail.aspx" target="_blank" rel="noopener">Wildberries</a>
+            <a class="btn ghost" href="https://www.ozon.ru/product/1232232516/" target="_blank" rel="noopener">Ozon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Artero -->
+      <article class="card product reveal d1">
+        <div class="carousel">
+          <div class="track">
+            <button type="button" aria-label="Увеличить фото 1"><img src="img/artero-1.jpg" alt="Artero Focus: набор из трёх махровых повязок на уши — красная, бирюзовая, коричневая" loading="lazy" onerror="this.closest('button').remove()"></button>
+          </div>
+          <button class="cbtn prev" type="button" aria-label="Предыдущее фото">‹</button>
+          <button class="cbtn next" type="button" aria-label="Следующее фото">›</button>
+          <span class="zoomhint">Нажмите, чтобы увеличить</span>
+          <div class="dots"></div>
+        </div>
+        <div class="body">
+          <div class="rank"><span class="n">3</span><span class="badge">Набор из 3 размеров</span></div>
+          <h3>Artero Focus A511</h3>
+          <div class="price"><span class="usd">$36,32</span><span class="rub">на artero.com (США) · Ozon 2 302–2 558 ₽ ≈ $27,79–30,88, <span class="unver">не проверено</span></span></div>
+          <div class="sizebox">
+            <span class="lbl">Размер для кошки</span>
+            <span class="sz">S</span>
+            <span class="dims">S 12 × 12 см · M 20 × 14 см · L 21 × 18 см</span>
+            <span class="sizenote">Под какой обхват головы рассчитан каждый размер, производитель не указывает.</span>
+          </div>
+          <p class="why">Бренд товаров для груминга. Махровый хлопок и эластичная ткань. Производитель прямо называет <strong>грозу и фейерверки</strong> среди ситуаций, когда стоит надевать повязку.</p>
+          <ul class="facts">
+            <li><span class="k">Как надевать</span><span>натянуть через морду, пока не закроются уши</span></li>
+            <li><span class="k">Стирка</span><span>в машинке, после каждого использования</span></li>
+            <li><span class="k">На WB</span><span>не нашла (искала «artero focus» 4 декабря)</span></li>
+          </ul>
+          <div class="pc">
+            <div class="plus"><b>Плюсы</b><ul><li>Мягкая плотная махра</li><li>Если S не подойдёт, есть ещё два размера</li></ul></div>
+            <div class="minus"><b>Минусы</b><ul><li>Дорого, а кошке нужен один размер</li><li>На сайте производителя про кошек ни слова, о них пишут только магазины</li></ul></div>
+          </div>
+          <div class="btns">
+            <a class="btn" href="https://www.ozon.ru/product/2340261744/" target="_blank" rel="noopener">Ozon</a>
+            <a class="btn ghost" href="https://artero.com/usa/petcare/focus-drying-ear-muffs-set" target="_blank" rel="noopener">Сайт Artero</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Happy Hoodie -->
+      <article class="card product reveal d2">
+        <div class="carousel">
+          <div class="track">
+            <button type="button" aria-label="Увеличить фото 1"><img src="img/happyhoodie-1.jpg" alt="Happy Hoodie XS: рыже-белая кошка в синей повязке" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 2"><img src="img/happyhoodie-2.jpg" alt="Happy Hoodie: таблица размеров по обхвату головы" loading="lazy" onerror="this.closest('button').remove()"></button>
+            <button type="button" aria-label="Увеличить фото 3"><img src="img/happyhoodie-3.jpg" alt="Happy Hoodie Small: синяя повязка 5 × 5 дюймов" loading="lazy" onerror="this.closest('button').remove()"></button>
+          </div>
+          <button class="cbtn prev" type="button" aria-label="Предыдущее фото">‹</button>
+          <button class="cbtn next" type="button" aria-label="Следующее фото">›</button>
+          <span class="zoomhint">Нажмите, чтобы увеличить</span>
+          <div class="dots"></div>
+        </div>
+        <div class="body">
+          <div class="rank"><span class="n">4</span><span class="badge">Оригинал · США</span></div>
+          <h3>Happy Hoodie</h3>
+          <div class="price"><span class="usd small">Цену проверить не удалось</span><span class="rub">продаётся в магазинах США</span></div>
+          <div class="sizebox">
+            <span class="lbl">Размер для кошки</span>
+            <span class="sz">XS или S</span>
+            <span class="dims">XS: обхват головы 20–25 см · S: 25–33 см</span>
+            <span class="sizenote">Кошки указаны в таблице производителя только у этих двух размеров.</span>
+          </div>
+          <p class="why">У Happy Hoodie <strong>самая понятная таблица размеров с кошками</strong>. Её удобно взять за ориентир, даже если покупаете другую повязку.</p>
+          <ul class="facts">
+            <li><span class="k">Ткань</span><span>двухслойная, с лёгким сжатием</span></li>
+            <li><span class="k">Посадка</span><span>производитель: под повязку должны свободно проходить четыре пальца</span></li>
+            <li><span class="k">Где купить</span><span>Chewy, Walmart, Target. На WB не нашла, Ozon проверить не смогла</span></li>
+          </ul>
+          <div class="pc">
+            <div class="plus"><b>Плюсы</b><ul><li>Размеры для кошек указаны прямо</li><li>Производитель честно описывает эффект</li></ul></div>
+            <div class="minus"><b>Минусы</b><ul><li>Заказывать из США</li><li>Chewy не пустил автоматическую проверку цены</li></ul></div>
+          </div>
+          <div class="btns one">
+            <a class="btn ghost" href="https://www.happyhoodie.com/find-your-size" target="_blank" rel="noopener">Таблица размеров на сайте</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2 class="reveal">Сравнение в одной таблице</h2>
+    <div class="tablewrap reveal d1">
+      <table>
+        <thead><tr><th>Модель</th><th>Размер для кошки</th><th>Обхват головы</th><th>Материал</th><th>Цена</th><th>Оценки</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><a href="https://www.wildberries.ru/catalog/1124487091/detail.aspx" target="_blank" rel="noopener"><b>★ Yoriki</b></a><span class="sub">WB · <a href="https://www.ozon.ru/product/4584375064/" target="_blank" rel="noopener">Ozon</a></span></td>
+            <td class="pill">1</td>
+            <td>до 35 см</td>
+            <td>трикотаж</td>
+            <td class="pill">$6,23<span class="sub">516 ₽ на WB</span></td>
+            <td>WB 5,0 (3)<span class="sub">Ozon 4,8 (90) — не проверено</span></td>
+          </tr>
+          <tr>
+            <td><a href="https://www.wildberries.ru/catalog/87750608/detail.aspx" target="_blank" rel="noopener"><b>Show Tech Ear Buddy</b></a><span class="sub">WB · <a href="https://www.ozon.ru/product/1232232516/" target="_blank" rel="noopener">Ozon</a></span></td>
+            <td class="pill">S, розовая</td>
+            <td>продавец: «40 см»<span class="sub">сама повязка 23 см</span></td>
+            <td>мягкий трикотаж</td>
+            <td class="pill">от $8,52<span class="sub">от 706 ₽, другие продавцы</span></td>
+            <td>4,8 (145)</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.ozon.ru/product/2340261744/" target="_blank" rel="noopener"><b>Artero Focus A511</b></a><span class="sub">Ozon · <a href="https://artero.com/usa/petcare/focus-drying-ear-muffs-set" target="_blank" rel="noopener">artero.com</a></span></td>
+            <td class="pill">S из набора</td>
+            <td>не указан<span class="sub">S 12 × 12 см</span></td>
+            <td>хлопок с махрой</td>
+            <td class="pill">$36,32<span class="sub">artero.com; Ozon ≈ $27,79–30,88</span></td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.happyhoodie.com/find-your-size" target="_blank" rel="noopener"><b>Happy Hoodie</b></a><span class="sub">магазины США</span></td>
+            <td class="pill">XS / S</td>
+            <td>20–25 / 25–33 см</td>
+            <td>двухслойная ткань</td>
+            <td>не проверено</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="size">
+  <div class="wrap">
+    <h2 class="reveal">Как подобрать размер</h2>
+    <div class="how">
+      <div class="card reveal d1">
+        <span class="num">1</span>
+        <h3>Измерьте голову</h3>
+        <p>Мягкой сантиметровой лентой в самом широком месте. Yoriki советует мерить перед ушами и над глазами, Happy Hoodie — по самой широкой части головы вместе с ушами.</p>
+      </div>
+      <div class="card reveal d2">
+        <span class="num">2</span>
+        <h3>Сверьте с таблицей</h3>
+        <p>До 35 см — Yoriki, размер 1. У Happy Hoodie: 20–25 см — XS, 25–33 см — S.</p>
+      </div>
+      <div class="card reveal d3">
+        <span class="num">3</span>
+        <h3>Проверьте посадку</h3>
+        <p>Уши закрыты, а глаза, нос и рот свободны. Повязка прилегает плотно, но не давит. Если сползает на глаза, подверните край или сложите повязку.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="train">
+  <div class="wrap">
+    <h2 class="reveal">Как приучить за 4 недели</h2>
+    <p class="sub-h reveal">Повязку стоит купить сейчас. Если впервые надеть её в новогоднюю ночь, она скорее напугает кошку ещё больше. Шаги ниже — по инструкциям производителей.</p>
+    <div class="how">
+      <div class="card reveal d1">
+        <span class="num">1</span>
+        <h3>Знакомство</h3>
+        <p>Дайте кошке понюхать повязку и оставьте её рядом с любимым местом. Потом наденьте на 2–3 минуты и сразу угостите лакомством.</p>
+        <p class="src">Источник: инструкция Yoriki</p>
+      </div>
+      <div class="card reveal d2">
+        <span class="num">2</span>
+        <h3>Понемногу дольше</h3>
+        <p>Каждый день прибавляйте понемногу, в спокойной обстановке и рядом с кошкой. Без присмотра — не дольше 20 минут.</p>
+        <p class="src">Ограничение 20 минут — из инструкции Yoriki</p>
+      </div>
+      <div class="card reveal d3">
+        <span class="num">3</span>
+        <h3>Не заставлять</h3>
+        <p>Если кошка нервничает и пытается стянуть повязку, снимите её и вернитесь к шагу 1. В новогоднюю ночь надевайте повязку до начала салюта: на уже испуганную кошку надеть её труднее.</p>
+        <p class="src">Источник: Happy Hoodie — «никогда не надевайте силой»</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="night">
+  <div class="wrap">
+    <div class="nighthead">
+      <h2 class="reveal">Ночь салюта: что ещё помогает</h2>
+      <img class="sticker" src="img/sticker.jpg" alt="Милый котик выглядывает из-под пледа" title="Фото: MisterDesgraciao, CC BY-SA 4.0, Wikimedia Commons" loading="lazy" onerror="this.remove()">
+    </div>
+    <p class="sub-h reveal">Советы британского благотворительного фонда Cats Protection. Повязка лучше всего работает в паре с ними.</p>
+    <ul class="tips">
+      <li class="card reveal d1"><span class="dot"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/></svg></span><div><b>Кошка дома, всё закрыто</b><span>После темноты держите кошку дома. Окна, двери и кошачью дверцу закройте.</span></div></li>
+      <li class="card reveal d1"><span class="dot"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5v10H3z"/><path d="M3 9h18"/></svg></span><div><b>Укрытие</b><span>Коробка или лежанка с пледом. Можно и повыше: лежанка на шкафу или коробка на прочной полке.</span></div></li>
+      <li class="card reveal d2"><span class="dot"><svg viewBox="0 0 24 24"><path d="M4 3v18M20 3v18M4 5c3 2 5 2 8 0s5-2 8 0"/></svg></span><div><b>Шторы задёрнуты</b><span>Так меньше слышно грохот и не видно вспышек.</span></div></li>
+      <li class="card reveal d2"><span class="dot"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><div><b>Фоновый звук</b><span>Включите радио или телевизор. Особенно успокаивает классическая музыка. Передачи с резкими звуками лучше не включать.</span></div></li>
+      <li class="card reveal d3"><span class="dot"><svg viewBox="0 0 24 24"><path d="M5 11h14l-1 9H6z"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><b>Лоток, еда и вода рядом</b><span>Если кошка весь вечер дома, рядом с укрытием должны быть лоток, миски с едой и водой.</span></div></li>
+      <li class="card reveal d3"><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></span><div><b>Не хватать на руки</b><span>Если взять кошку на руки или тискать, страх может стать сильнее. Если она сама пришла за лаской, гладить можно. Ведите себя как обычно.</span></div></li>
+      <li class="card reveal d1"><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 2v6M8 8h8v6a4 4 0 0 1-8 0z"/><path d="M12 18v4"/></svg></span><div><b>Феромоновый диффузор</b><span>Например, FELIWAY. Включите его за пару недель до салютов, то есть уже сейчас.</span></div></li>
+      <li class="card reveal d2"><span class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/></svg></span><div><b>Не запирать в одной комнате</b><span>Некоторые кошки нервничают сильнее, если их закрыть. Пусть сама выберет, где прятаться.</span></div></li>
+    </ul>
+    <div class="card vet reveal">
+      <h3>Если страх очень сильный — к ветеринару заранее</h3>
+      <p>Cats Protection советует идти к ветеринару, если кошка сильно нервничает, несмотря на всё перечисленное. Врач может направить к зоопсихологу или назначить успокоительное на вечер салюта.</p>
+      <p>Пример такого препарата — габапентин. В слепом рандомизированном исследовании на 20 кошках одна доза перед поездкой к врачу уменьшала стресс при перевозке и осмотре (<a href="https://pubmed.ncbi.nlm.nih.gov/29099247/" target="_blank" rel="noopener">van Haaften и соавт., JAVMA, 2017</a>). Исследование было про визит к врачу, а не про салюты. Нужен ли препарат и в какой дозе, решает только ветеринар.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <h2 class="reveal">Источники</h2>
+    <div class="card sources reveal d1">
+      <ol>
+        <li><a href="https://www.wildberries.ru/catalog/1124487091/detail.aspx" target="_blank" rel="noopener">Yoriki на Wildberries</a>: цена, оценки, таблица размеров и инструкция на картинках продавца.</li>
+        <li><a href="https://www.wildberries.ru/catalog/87750608/detail.aspx" target="_blank" rel="noopener">Show Tech Ear Buddy S на Wildberries</a>: размеры, наличие, оценки и отзывы (в том числе про мейн-куна и про салют). <a href="https://www.wildberries.ru/catalog/87750609/detail.aspx" target="_blank" rel="noopener">Размер M</a> для сравнения: 1 042 ₽ ≈ $12,58, окружность повязки 24,5 см.</li>
+        <li><a href="https://artero.com/usa/petcare/focus-drying-ear-muffs-set" target="_blank" rel="noopener">Artero Focus A511 на сайте производителя</a>: материал, размеры, цена $36,32, применение при грозе и фейерверках.</li>
+        <li>Happy Hoodie: <a href="https://www.happyhoodie.com/find-your-size" target="_blank" rel="noopener">таблица размеров</a> и <a href="https://www.happyhoodie.com/how-it-works" target="_blank" rel="noopener">как работает</a> (FAQ: «уменьшает шум, но не убирает полностью», «не надевайте силой»).</li>
+        <li><a href="https://www.cats.org.uk/fireworks" target="_blank" rel="noopener">Cats Protection: кошки и фейерверки</a>.</li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/29099247/" target="_blank" rel="noopener">van Haaften K. A. и соавт. Габапентин у кошек перед визитом к ветеринару. JAVMA, 2017 (PubMed)</a>.</li>
+        <li>Ссылки на Ozon (<a href="https://www.ozon.ru/product/4584375064/" target="_blank" rel="noopener">Yoriki</a>, <a href="https://www.ozon.ru/product/2340261744/" target="_blank" rel="noopener">Artero</a>, <a href="https://www.ozon.ru/product/1232232516/" target="_blank" rel="noopener">Show Tech</a>) взяты из вашей таблицы. Ozon не пускает автоматическую проверку, поэтому цены и оценки оттуда не подтверждены.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Курс: 1 $ = 82,8380 ₽, официальный курс <a href="https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&amp;UniDbQuery.To=04.12.2026" target="_blank" rel="noopener">ЦБ РФ на 04.12.2026</a>.</p>
+    <p>Цены и наличие на Wildberries проверены 4 декабря 2026 года, регион Москва. Основная цена указана без WB Кошелька. Цены меняются часто, поэтому перед покупкой проверьте их по ссылке.</p>
+    <p>Фото товаров взяты с Wildberries, artero.com и happyhoodie.com. Стикер: «Cat hiding under a blanket», MisterDesgraciao, <a href="https://commons.wikimedia.org/wiki/File:Cat_hiding_under_a_blanket.jpg" target="_blank" rel="noopener">CC BY-SA 4.0, Wikimedia Commons</a>.</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+  <button class="x" type="button" aria-label="Закрыть">×</button>
+  <button class="lp" type="button" aria-label="Предыдущее">‹</button>
+  <img alt="">
+  <button class="ln" type="button" aria-label="Следующее">›</button>
+  <div class="cnt"></div>
+</div>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'), lbImg=lb.querySelector('img'), lbCnt=lb.querySelector('.cnt'), list=[], cur=0, lastFocus=null;
+  function show(){ lbImg.src=list[cur].src; lbImg.alt=list[cur].alt; lbCnt.textContent=(cur+1)+' / '+list.length;
+    lb.querySelector('.lp').style.display=lb.querySelector('.ln').style.display=list.length>1?'':'none'; }
+  function openLb(l,i){ list=l; cur=i; lastFocus=document.activeElement; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; lb.querySelector('.x').focus(); }
+  function closeLb(){ lb.classList.remove('open'); document.body.style.overflow=''; if(lastFocus) lastFocus.focus(); }
+  function step(d){ cur=(cur+d+list.length)%list.length; show(); }
+  lb.querySelector('.x').addEventListener('click',closeLb);
+  lb.querySelector('.lp').addEventListener('click',function(e){e.stopPropagation();step(-1)});
+  lb.querySelector('.ln').addEventListener('click',function(e){e.stopPropagation();step(1)});
+  lb.addEventListener('click',function(e){ if(e.target===lb) closeLb(); });
+  document.addEventListener('keydown',function(e){ if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') closeLb(); else if(e.key==='ArrowLeft') step(-1); else if(e.key==='ArrowRight') step(1); });
+
+  document.querySelectorAll('.carousel').forEach(function(c){
+    var track=c.querySelector('.track'), dots=c.querySelector('.dots'), prev=c.querySelector('.prev'), next=c.querySelector('.next');
+    function slides(){ return track.children; }
+    function paintDots(){ dots.innerHTML=''; var n=slides().length;
+      prev.style.display=next.style.display=dots.style.display=n>1?'':'none';
+      for(var i=0;i<n;i++){ dots.appendChild(document.createElement('span')); } paint(); }
+    function idx(){ return Math.round(track.scrollLeft/Math.max(1,track.clientWidth)); }
+    function paint(){ var k=idx(); [].forEach.call(dots.children,function(d,j){ d.className=j===k?'on':''; }); }
+    function go(d){ var n=slides().length; var k=(idx()+d+n)%n; track.scrollTo({left:k*track.clientWidth,behavior:'smooth'}); }
+    prev.addEventListener('click',function(){go(-1)});
+    next.addEventListener('click',function(){go(1)});
+    track.addEventListener('scroll',function(){ requestAnimationFrame(paint); },{passive:true});
+    track.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b) return;
+      var arr=[].slice.call(slides()), j=arr.indexOf(b);
+      openLb(arr.map(function(s){ var im=s.querySelector('img'); return {src:im.src,alt:im.alt}; }), j);
+    });
+    paintDots();
+    new MutationObserver(paintDots).observe(track,{childList:true});
+  });
+  document.querySelectorAll('img[data-lb]').forEach(function(im){
+    function o(){ openLb([{src:im.src,alt:im.alt}],0); }
+    im.addEventListener('click',o);
+    im.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); o(); } });
+  });
+})();
+</script>
+<script type="module">
+(async () => {
+  try{
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const { animate } = await import("https://cdn.jsdelivr.net/npm/motion@11/+esm");
+    // Только hover/tap-микроанимации; видимость контента от JS не зависит
+    document.querySelectorAll('.btn, .product, .how .card, .honest .card, .tips li').forEach(el => {
+      const big = el.classList.contains('btn') ? 1.03 : 1.01;
+      el.addEventListener('pointerenter', () => animate(el, { scale: big }, { duration: .2 }));
+      el.addEventListener('pointerleave', () => animate(el, { scale: 1 }, { duration: .2 }));
+      el.addEventListener('pointerdown', () => animate(el, { scale: .98 }, { duration: .1 }));
+      el.addEventListener('pointerup', () => animate(el, { scale: big }, { duration: .15 }));
+    });
+    const st = document.querySelector('.sticker');
+    if (st){
+      st.addEventListener('pointerenter', () => animate(st, { rotate: [6, -8, 10, -4, 6] }, { duration: .7 }));
+      st.addEventListener('click', () => animate(st, { scale: [1, 1.15, 1], rotate: [6, -10, 6] }, { duration: .5 }));
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
