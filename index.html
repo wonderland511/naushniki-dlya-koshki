@@ -58,14 +58,6 @@ main{padding-bottom:64px}
 .sub-h{margin:0 0 22px;max-width:760px;color:var(--muted)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
 
-/* Честно */
-.honest{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.honest .card{padding:22px}
-.honest .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--chip);border:1px solid var(--line);margin-bottom:12px}
-.honest .ic svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.honest h3{font-size:19px;margin:0 0 8px}
-.honest p{margin:0;color:var(--muted);font-size:15.5px}
-
 /* Заказ в другой город */
 .choice{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .opt{padding:24px;display:flex;flex-direction:column;gap:12px}
@@ -74,11 +66,10 @@ main{padding-bottom:64px}
 .opt h3{font-size:24px}
 .opt p{margin:0;color:var(--muted);font-size:15.5px}
 .opt p strong{color:var(--text)}
-.msg{margin-top:18px;padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.msg{padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.msg .btn{width:100%}
 .msg .lbl{color:var(--muted);font-size:14px}
-.msg p{margin:6px 0 0;font-size:17px}
-.remote-note{margin:16px 0 0;color:var(--muted);max-width:820px}
-.remote-note strong{color:var(--text)}
+.msg p{margin:10px 0 0;font-size:19px;line-height:1.5}
 
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;
   border-radius:999px;padding:5px 11px;background:var(--chip);color:var(--text);border:1px solid var(--line)}
@@ -170,10 +161,8 @@ main{padding-bottom:64px}
 @media (max-width:860px){
   .herogrid{grid-template-columns:minmax(0,1fr)}
   .herofig{max-width:380px}
-  .grid2,.how,.honest,.tips{grid-template-columns:minmax(0,1fr)}
+  .grid2,.how,.tips{grid-template-columns:minmax(0,1fr)}
   .choice{grid-template-columns:minmax(0,1fr)}
-  .msg{grid-template-columns:1fr}
-  .msg .btn{width:100%}
   header.hero{padding-top:40px}
   .sticker{width:96px;height:96px}
 }
@@ -195,7 +184,6 @@ main{padding-bottom:64px}
       <p class="lead reveal d2">Для кошек делают не наушники, а мягкие повязки-снуды. Они плотно закрывают уши, приглушают грохот и слегка обнимают голову. Ниже: что заказать в другой город, какой нужен размер и как приучить кошечку до Нового года.</p>
       <ul class="chips reveal d3">
         <li>Голову измерят → <b>Yoriki, размер 1</b></li>
-        <li>Не измерят → <b>набор Artero S, M, L</b></li>
         <li>Отправьте <b>до праздников</b></li>
       </ul>
     </div>
@@ -208,34 +196,10 @@ main{padding-bottom:64px}
 
 <main>
 
-<section id="honest">
-  <div class="wrap">
-    <h2 class="reveal">Сначала честно</h2>
-    <p class="sub-h reveal">Повязка помогает, но волшебной кнопки «тишина» нет. Чтобы потом не разочароваться, вот три вещи, которые стоит знать заранее.</p>
-    <div class="honest">
-      <div class="card reveal d1">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
-        <h3>Тише, но не беззвучно</h3>
-        <p>Создатели Happy Hoodie прямо пишут: повязка «уменьшает шум, но не убирает его полностью». По их словам, звук глушит не толщина ткани, а то, что ткань плотно прижимает уши и мягко сдавливает голову.</p>
-      </div>
-      <div class="card reveal d2">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
-        <h3>Только если кошка согласна</h3>
-        <p>Некоторым кошкам повязка сама по себе неприятна. В отзыве на WB владелица мейн-куна пишет: «Коту не понравилось, сбежал». Поэтому приучать нужно заранее, а надевать силой нельзя.</p>
-      </div>
-      <div class="card reveal d3">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
-        <h3>Помощник, а не лечение</h3>
-        <p>Независимых исследований таких повязок на кошках я не нашла. В одном отзыве на WB владелец собаки пишет, что от салюта повязка «не помогает совсем». Лучше всего она работает вместе с укрытием, закрытыми окнами и фоновым звуком <a href="#night">(см. ниже)</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="remote">
   <div class="wrap">
     <h2 class="reveal">Заказ в другой город</h2>
-    <p class="sub-h reveal">Кошечка сейчас не с вами, поэтому сначала решите одно: сможет ли тот, кто рядом с ней, измерить ей голову.</p>
+    <p class="sub-h reveal">Кошечка сейчас не с вами, поэтому попросите того, кто рядом с ней, измерить ей голову: от обхвата зависит размер.</p>
     <div class="choice">
       <div class="card opt best reveal d1">
         <span class="q">Если голову измерят</span>
@@ -247,25 +211,14 @@ main{padding-bottom:64px}
           <a class="btn ghost" href="https://www.ozon.ru/product/4584375064/" target="_blank" rel="noopener">Ozon</a>
         </div>
       </div>
-      <div class="card opt reveal d2">
-        <span class="q">Если измерить нельзя</span>
-        <h3>Набор Artero Focus A511: S, M и L</h3>
-        <div class="price"><span class="usd">$27,79–30,88</span><span class="rub">2 302–2 558 ₽ на Ozon, <span class="unver">не проверено</span> · $36,32 на artero.com</span></div>
-        <p>Три размера в одной коробке: можно примерить на месте и выбрать подходящий. Для кошки ориентир — <strong>S, 12 × 12 см</strong>, почти как Happy Hoodie S (12,7 × 12,7 см) для обхвата 25–33 см. Фейерверки производитель называет прямо. А вот кошек на его сайте нет (проверила 5 языковых версий), и в адресе карточки на Ozon написано «для собак».</p>
-        <div class="btns">
-          <a class="btn" href="https://www.ozon.ru/product/2340261744/" target="_blank" rel="noopener">Ozon</a>
-          <a class="btn ghost" href="https://artero.com/usa/petcare/focus-drying-ear-muffs-set" target="_blank" rel="noopener">Сайт Artero</a>
+      <div class="card msg reveal d2">
+        <div>
+          <span class="lbl">Сообщение, чтобы попросить измерить</span>
+          <p id="msgText">Можешь, пожалуйста, мягким сантиметром измерить кошечке обхват головы в самом широком месте — перед ушками, чуть выше глаз — и прислать цифру?</p>
         </div>
+        <button class="btn ghost" type="button" id="copyMsg">Скопировать</button>
       </div>
     </div>
-    <div class="card msg reveal">
-      <div>
-        <span class="lbl">Сообщение, чтобы попросить измерить</span>
-        <p id="msgText">Можешь, пожалуйста, мягким сантиметром измерить кошечке обхват головы в самом широком месте — перед ушками, чуть выше глаз — и прислать цифру?</p>
-      </div>
-      <button class="btn ghost" type="button" id="copyMsg">Скопировать</button>
-    </div>
-    <p class="remote-note reveal"><strong>Отправьте заказ до праздников.</strong> Тогда человек рядом с кошечкой успеет спокойно, днём, познакомить её с повязкой (<a href="#train">как приучить</a>). Если она сразу пытается повязку снять, надевать силой не нужно: в новогоднюю ночь пусть лучше спрячется в привычном укрытии.</p>
   </div>
 </section>
 
@@ -328,7 +281,7 @@ main{padding-bottom:64px}
           <div class="dots"></div>
         </div>
         <div class="body">
-          <div class="rank"><span class="n">2</span><span class="badge">Если голову не измерить</span></div>
+          <div class="rank"><span class="n">2</span><span class="badge">Набор из 3 размеров</span></div>
           <h3>Artero Focus A511</h3>
           <div class="price"><span class="usd">$36,32</span><span class="rub">на artero.com (США) · Ozon 2 302–2 558 ₽ ≈ $27,79–30,88, <span class="unver">не проверено</span></span></div>
           <div class="sizebox">
@@ -582,7 +535,7 @@ main{padding-bottom:64px}
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const { animate } = await import("https://cdn.jsdelivr.net/npm/motion@11/+esm");
     // Только hover/tap-микроанимации; видимость контента от JS не зависит
-    document.querySelectorAll('.btn, .product, .opt, .how .card, .honest .card, .tips li').forEach(el => {
+    document.querySelectorAll('.btn, .product, .opt, .how .card, .tips li').forEach(el => {
       const big = el.classList.contains('btn') ? 1.03 : 1.01;
       el.addEventListener('pointerenter', () => animate(el, { scale: big }, { duration: .2 }));
       el.addEventListener('pointerleave', () => animate(el, { scale: 1 }, { duration: .2 }));
